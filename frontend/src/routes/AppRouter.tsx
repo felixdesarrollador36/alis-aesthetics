@@ -8,9 +8,11 @@ import { GiftCardsPage } from '../pages/GiftCardsPage'
 import { HomePage } from '../pages/HomePage'
 import { ServicesPage } from '../pages/ServicesPage'
 
+const basename = import.meta.env.BASE_URL.replace(/\/$/, '') || undefined
+
 export function AppRouter() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={basename}>
       <Routes>
         <Route element={<MainLayout />}>
           <Route index element={<HomePage />} />
